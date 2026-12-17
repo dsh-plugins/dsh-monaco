@@ -1,6 +1,6 @@
 {
   "name": "@dsh-plugin/dsh-monaco",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "type": "module",
   "description": "Monaco editor inside the DSH right sidebar: it takes over the file preview for text and code files, edits in place, saves with a version guard, and exposes a language/theme extension API to other plugins.",
   "exports": {
@@ -58,15 +58,15 @@
     "code-editor"
   ],
   "peerDependencies": {
-    "@deepseek-ai/cordis": "~4.1.0"
+    "@deepseek-ai/cordis": "~4.2.1"
   },
   "dependencies": {
-    "@deepseek-ai/schemastery": "^3.19.0",
+    "@deepseek-ai/schemastery": "^3.20.1",
     "monaco-editor": "0.57.0"
   },
   "devDependencies": {
-    "@deepseek-ai/cordis": "4.1.0",
-    "@deepseek-ai/schemastery": "3.19.0",
+    "@deepseek-ai/cordis": "4.2.1",
+    "@deepseek-ai/schemastery": "3.20.1",
     "@types/node": "22.19.1",
     "@types/react": "19.3.0",
     "react": "19.3.1",
@@ -74,8 +74,8 @@
     "typescript": "5.9.3"
   },
   "engines": {
-    "node": ">=22.18.0",
-    "dsh": ">=0.2.2-rc.2 <0.3.0"
+    "node": "^24.22.3 || >=26.13.1",
+    "dsh": "^0.3.0-rc.3"
   },
   "dsh": {
     "bundle": {
